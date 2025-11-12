@@ -1,16 +1,16 @@
 # Multi-Agent Workshop Projects
 
 **Workshop Date:** November 11, 2025  
-**Presenter:** Joshua Burdick, AI Automation Wizard  
+**Presenter:** Joshua Burdick  
 **Focus:** Live demonstration of multi-agent orchestration using LangGraph
 
-> 📖 **[View Interactive Workshop Summary](https://gixgosu.github.io/MultiAgentWorkshop/workshop_summary.html)** - Beautifully formatted HTML version of the workshop
+> 📖 **[View Interactive Workshop Summary](https://gixgosu.github.io/MultiAgentWorkshop/docs/workshop_summary.html)** - Complete workshop recap with detailed notes
 
 ---
 
 ## 🎯 Overview
 
-This repository contains two complete multi-agent AI systems built during a live workshop demonstrating the power of specialized agent collaboration. Both projects showcase how teams of focused AI agents achieve **96-98% accuracy** compared to **70-80% for single-agent approaches** by dividing complex tasks into specialized roles.
+This repository contains two multi-agent AI systems built during a live workshop demonstrating specialized agent collaboration. Both projects show how dividing complex tasks into focused agent roles can improve output quality and consistency through specialization.
 
 ### Projects
 
@@ -27,14 +27,6 @@ This repository contains two complete multi-agent AI systems built during a live
 - **Supervisor:** Central coordinator assigning tasks
 - **Committee:** Multiple agents providing perspectives
 - **Event-Driven:** Agents reacting to triggers
-
-### Why Multi-Agent Systems?
-
-| Approach | Accuracy | Use Case |
-|----------|----------|----------|
-| Single LLM | 70-75% | Simple queries |
-| LLM + RAG | ~80% | Knowledge retrieval |
-| **Multi-Agent** | **96-98%** | **Complex workflows** |
 
 ### Architecture Principles
 
@@ -179,15 +171,9 @@ Both projects demonstrate **proof-of-concept** multi-agent patterns. To make the
 
 ---
 
-## 📈 Workshop Success Metrics
+## 📈 Workshop Deliverables
 
-### Productivity Claims
-
-- **200-300x Multiplier:** Parallel agent teams working on different projects simultaneously
-- **500K+ Lines/Day:** With 98-99% working code using multi-agent workflows
-- **96-98% Accuracy:** Validated through specialized role separation
-
-### Deliverables Created Live
+### What Was Built During the Live Demo
 
 **Canary Swarm:**
 - ✅ 9-agent team design with clear role definitions
@@ -199,7 +185,7 @@ Both projects demonstrate **proof-of-concept** multi-agent patterns. To make the
 **DM Squad:**
 - ✅ 5-agent team for D&D campaign generation
 - ✅ Complete campaign setting: "The Shattered Succession"
-- ✅ Two full table-ready sessions with 445+ lines of content
+- ✅ Two full table-ready sessions with detailed content
 - ✅ Markdown prompt-based implementation for accessibility
 
 ---
@@ -271,15 +257,18 @@ These demonstrate meta-awareness and system design insights from the agents' per
 ## 📖 Documentation
 
 ### Workshop Materials
-- `workshop_summary.html` - Complete workshop summary with styling
+
+- `docs/workshop_summary.html` - Complete workshop summary with styling
 - `canary_swarm/WORKSHOP_SUMMARY.md` - Detailed workshop notes
 
 ### Research & Analysis
+
 - `canary_swarm/research_report.md` - Competitor analysis, techniques, KPIs
 - `canary_swarm/differentiation_plan.md` - Market positioning strategy
 - `canary_swarm/source_verification_report.md` - Citation validation
 
 ### Session Content
+
 - `dnd_dm_squad/campaign_setting.md` - Complete world-building guide
 - `dnd_dm_squad/session_1_table_ready.md` - Full playable session
 - `dnd_dm_squad/session_2_table_ready.md` - Continuation with branching paths
@@ -316,17 +305,7 @@ python -m canary_swarm.run  # OR python main.py
 
 ---
 
-## 💡 Key Insights from Joshua Burdick
-
-> "As an automation engineer, this is the most exciting thing ever because I'm not stuck with how fast I can type and speak anymore. I can work at the speed at which my brain works."
-
-### The 200-300x Productivity Claim
-
-Not hyperbole when you understand what's happening:
-- Multiple agent teams run in parallel on different projects
-- Each agent contributes specialized expertise simultaneously
-- Human orchestrates rather than implements
-- Output is 98-99% production-ready code
+## 💡 Workshop Insights
 
 ### Multi-Agent Design Philosophy
 
@@ -335,6 +314,8 @@ Not hyperbole when you understand what's happening:
 3. **Synthesis > Generation** - Combine expert outputs rather than inventing from scratch
 4. **Observable > Opaque** - Every handoff visible, debuggable, improvable
 5. **Iterative > Perfect** - Ship working systems, refine agents independently
+
+> **See [docs/workshop_summary.html](./docs/workshop_summary.html) for complete workshop notes, Q&A, and detailed agent reflections.**
 
 ---
 
@@ -368,9 +349,10 @@ This project is shared for educational purposes, demonstrating multi-agent orche
 
 ## 📞 Contact & Resources
 
-**Workshop Presenter:** Joshua Burdick - AI Automation Wizard
+**Workshop Presenter:** Joshua Burdick
 
 **Related Technologies:**
+
 - [LangGraph](https://github.com/langchain-ai/langgraph) - Multi-agent orchestration framework
 - [LangChain](https://github.com/langchain-ai/langchain) - LLM application framework
 - [GitHub Copilot](https://github.com/features/copilot) - AI pair programming
@@ -382,11 +364,9 @@ This project is shared for educational purposes, demonstrating multi-agent orche
 
 **The future of AI automation isn't bigger models doing everything—it's smaller, focused agents doing one thing excellently and trusting their teammates to handle the rest.**
 
-Both Canary Swarm and DM Squad prove this principle works for security testing, creative storytelling, research automation, and complex workflows. The multi-agent orchestration pattern scales from rapid markdown prototypes to production LangGraph systems.
-
-That's not just good AI architecture—that's good **any** architecture.
+Both Canary Swarm and DM Squad demonstrate this principle for security testing, creative storytelling, research automation, and complex workflows. The multi-agent orchestration pattern scales from rapid markdown prototypes to production LangGraph systems.
 
 ---
 
-**Built with ❤️ during the Live Multi-Agent Orchestration Workshop**  
+**Built during the Live Multi-Agent Orchestration Workshop**  
 **November 11, 2025**

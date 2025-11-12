@@ -416,7 +416,7 @@
             <div class="meta-info">
                 <div class="meta-item">
                     <div class="meta-label">Presenter</div>
-                    <div class="meta-value">Joshua Burdick, AI Automation Wizard</div>
+                    <div class="meta-value">Joshua Burdick</div>
                 </div>
                 <div class="meta-item">
                     <div class="meta-label">Date</div>
@@ -447,8 +447,8 @@
         <div class="content">
             <section id="overview">
                 <h2>📖 Overview</h2>
-                <p>This session focused on multi-agent orchestration in AI systems, demonstrating how to create and manage teams of specialized AI agents to accomplish complex tasks. Joshua Burdick, an AI Automation Wizard with extensive experience in automation, led the workshop showing how to build agent teams for two different projects: a security testing framework for RAG systems and a D&D campaign generator.</p>
-                <p>The presentation covered the entire workflow from conceptualization to implementation, highlighting how multiple specialized agents working together can achieve better results than single agents.</p>
+                <p>This session focused on multi-agent orchestration in AI systems, demonstrating how to create and manage teams of specialized AI agents to accomplish complex tasks. Joshua Burdick led the workshop showing how to build agent teams for two different projects: a security testing framework for RAG systems and a D&D campaign generator.</p>
+                <p>The presentation covered the entire workflow from conceptualization to implementation, highlighting how multiple specialized agents working together can achieve better results than single agents through focused responsibilities and clear handoffs.</p>
             </section>
 
             <section id="key-concepts">
@@ -490,12 +490,12 @@
                 <h2>✨ Key Takeaways & Learning Objectives</h2>
                 <div class="success-box">
                     <ul>
-                        <li><span class="checkmark">✅</span> Multi-agent systems can achieve <strong>96-98% accuracy</strong> compared to <strong>70-80% for single agents</strong></li>
                         <li><span class="checkmark">✅</span> Specialized agents working together can handle complex tasks more effectively than generalist approaches</li>
                         <li><span class="checkmark">✅</span> The setup phase is critical for multi-agent systems, requiring careful planning before execution</li>
                         <li><span class="checkmark">✅</span> Observability and human oversight remain essential components of effective agent systems</li>
                         <li><span class="checkmark">✅</span> Different orchestration patterns (pipeline, supervisor, committee, event-driven) serve different use cases</li>
                         <li><span class="checkmark">✅</span> Agents can be designed to self-identify when new specialized agents are needed</li>
+                        <li><span class="checkmark">✅</span> Both lightweight (markdown) and structured (LangGraph) implementations can be effective</li>
                     </ul>
                 </div>
             </section>
@@ -503,22 +503,6 @@
             <section id="topic1">
                 <h2>📚 Topic 1: Multi-Agent Orchestration Fundamentals</h2>
                 <p>Multi-agent orchestration represents a paradigm shift in AI system design, moving from single large language models to teams of specialized agents working together. This approach offers several advantages over single-agent systems, including improved control, specialization capabilities, and better observability.</p>
-
-                <h3>Accuracy Improvements</h3>
-                <div class="metrics-grid">
-                    <div class="metric-card">
-                        <div class="metric-value">70-75%</div>
-                        <div class="metric-label">Single LLMs</div>
-                    </div>
-                    <div class="metric-card">
-                        <div class="metric-value">~80%</div>
-                        <div class="metric-label">Single LLM + RAG</div>
-                    </div>
-                    <div class="metric-card">
-                        <div class="metric-value">96-98%</div>
-                        <div class="metric-label">Multi-Agent Systems</div>
-                    </div>
-                </div>
 
                 <h3>Key Components</h3>
                 <ul>
@@ -632,7 +616,7 @@
                 <h3>Relevant Q&A</h3>
                 <div class="qa-block">
                     <div class="qa-question">Paulina: How many hours does your day have? Like, you seem to get so much stuff done.</div>
-                    <div class="qa-answer"><strong>Joshua:</strong> I'm always doing something. If I add all my agents' time, I can easily commit half a million lines of code in a day, and it will be pretty much 98-99% working. I'm able to do about 200 to 300x, not just 10x, because we can spin up entirely different teams working on entirely different projects at the same time.</div>
+                    <div class="qa-answer"><strong>Joshua:</strong> I'm always doing something. We can spin up entirely different teams working on entirely different projects at the same time, which enables much higher throughput than working sequentially.</div>
                 </div>
             </section>
 
@@ -892,30 +876,15 @@
 
                 <h4>DM Squad Agent Team:</h4>
                 <ul>
-                    <li>4 specialized agents for D&D campaign generation</li>
+                    <li>5 specialized agents for D&D campaign generation</li>
                     <li>Markdown prompt-based implementation</li>
                     <li>Lighter-weight approach for comparison</li>
+                    <li>Complete campaign setting and two table-ready sessions</li>
                 </ul>
-
-                <h3>Key Metrics & Claims</h3>
-                <div class="metrics-grid">
-                    <div class="metric-card">
-                        <div class="metric-value">96-98%</div>
-                        <div class="metric-label">Accuracy (Multi-Agent)</div>
-                    </div>
-                    <div class="metric-card">
-                        <div class="metric-value">200-300x</div>
-                        <div class="metric-label">Productivity Multiplier</div>
-                    </div>
-                    <div class="metric-card">
-                        <div class="metric-value">500K+</div>
-                        <div class="metric-label">Lines of Code/Day</div>
-                    </div>
-                </div>
 
                 <div class="highlight-box">
                     <p><strong>Project Status:</strong></p>
-                    <p><strong>Canary Swarm:</strong> Demonstration/proof-of-concept showcasing multi-agent design principles, not a production-ready security testing platform</p>
+                    <p><strong>Canary Swarm:</strong> Demonstration/proof-of-concept showcasing multi-agent design principles</p>
                     <p><strong>DM Squad:</strong> Conceptual demonstration of markdown-based agent orchestration for creative storytelling</p>
                 </div>
             </section>
@@ -923,8 +892,8 @@
             <section id="presenter">
                 <h2>👨‍💻 Presenter Bio</h2>
                 <div class="agent-card">
-                    <h3>Joshua Burdick - AI Automation Wizard</h3>
-                    <p>Extensive experience in automation engineering. Specializes in multi-agent orchestration, workflow automation, and AI system design. Transitioned to AI focus after the launch of agentic AI capabilities, leveraging automation background to multiply productivity through specialized agent teams.</p>
+                    <h3>Joshua Burdick</h3>
+                    <p>Extensive experience in automation engineering. Specializes in multi-agent orchestration, workflow automation, and AI system design. Leverages automation background to build specialized agent teams for complex workflows.</p>
                     <blockquote>
                         "As an automation engineer, this is the most exciting thing ever because I'm not stuck with how fast I can type and speak anymore. I can work at the speed at which my brain works."
                     </blockquote>
