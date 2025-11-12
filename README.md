@@ -4,6 +4,8 @@
 **Presenter:** Joshua Burdick, AI Automation Wizard  
 **Focus:** Live demonstration of multi-agent orchestration using LangGraph
 
+> 📖 **[View Interactive Workshop Summary](https://gixgosu.github.io/MultiAgentWorkshop/workshop_summary.html)** - Beautifully formatted HTML version of the workshop
+
 ---
 
 ## 🎯 Overview
